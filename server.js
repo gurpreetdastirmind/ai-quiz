@@ -114,7 +114,8 @@ const distPath = path.join(__dirname, 'dist');
 app.use(express.static(distPath));
 
 // SPA fallback — any non-API route returns index.html
-app.get('*', (req, res) => {
+// SPA fallback — any non-API route returns index.html
+app.get('/*splat', (req, res) => {
   if (req.path.startsWith('/api')) return res.status(404).json({ error: 'Not found' });
   res.sendFile(path.join(distPath, 'index.html'));
 });
