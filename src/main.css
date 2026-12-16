@@ -1,0 +1,86 @@
+/* main.css — global reset, variables, base typography */
+:root {
+  --navy: #0f1e3d;
+  --navy-soft: #1e2a4a;
+  --blue: #1e3a8a;
+  --blue-hover: #1d4ed8;
+  --teal: #0d9488;
+  --teal-soft: #ccfbf1;
+  --canvas: #ffffff;
+  --surface: #f8fafc;
+  --border: #d1d5db;
+  --border-soft: #e5e7eb;
+  --muted: #6b7280;
+  --danger: #b91c1c;
+  --danger-soft: #fef2f2;
+  --ok-soft: #ecfdf5;
+  --focus: #0d9488;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --shadow: 0 2px 8px rgba(15, 30, 61, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--navy);
+  background: var(--surface);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  margin: 0 0 12px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+h1 { font-size: 22px; }
+h2 { font-size: 18px; }
+h3 { font-size: 16px; }
+
+p { margin: 0 0 12px; }
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+a:hover { text-decoration: underline; }
+
+/* Focus ring — visible everywhere for accessibility */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Utility */
+.muted { color: var(--muted); font-size: 13px; }
+.hidden { display: none !important; }

@@ -1,0 +1,706 @@
+[
+  {
+    "id": "tech-001",
+    "category": "technology",
+    "difficulty": "easy",
+    "prompt": "Which technology recognises gestures from a camera feed?",
+    "options": [
+      { "id": "A", "text": "Blockchain" },
+      { "id": "B", "text": "Computer Vision" },
+      { "id": "C", "text": "Cloud Computing" },
+      { "id": "D", "text": "Databases" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Computer vision interprets images and video to recognise visual patterns such as hand gestures."
+  },
+  {
+    "id": "tech-002",
+    "category": "technology",
+    "difficulty": "easy",
+    "prompt": "What does 'AI' stand for?",
+    "options": [
+      { "id": "A", "text": "Automated Input" },
+      { "id": "B", "text": "Artificial Intelligence" },
+      { "id": "C", "text": "Applied Internet" },
+      { "id": "D", "text": "Advanced Interface" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "AI stands for Artificial Intelligence — machines performing tasks that normally need human intelligence."
+  },
+  {
+    "id": "tech-003",
+    "category": "technology",
+    "difficulty": "easy",
+    "prompt": "Which of these is a pretrained model used for hand tracking?",
+    "options": [
+      { "id": "A", "text": "MediaPipe Hand Landmarker" },
+      { "id": "B", "text": "MySQL" },
+      { "id": "C", "text": "Nginx" },
+      { "id": "D", "text": "Git" }
+    ],
+    "correctOptionId": "A",
+    "explanation": "MediaPipe's Hand Landmarker detects 21 hand landmarks from a single image or video frame."
+  },
+  {
+    "id": "tech-004",
+    "category": "technology",
+    "difficulty": "medium",
+    "prompt": "What is a 'landmark' in hand tracking?",
+    "options": [
+      { "id": "A", "text": "A saved bookmark in the browser" },
+      { "id": "B", "text": "A key point on the hand, such as a fingertip or joint" },
+      { "id": "C", "text": "A type of database index" },
+      { "id": "D", "text": "A network router" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Landmarks are coordinate points on the hand; MediaPipe returns 21 of them, including fingertips and joints."
+  },
+  {
+    "id": "tech-005",
+    "category": "technology",
+    "difficulty": "medium",
+    "prompt": "Why is inference throttled to about 15–20 FPS in a browser demo?",
+    "options": [
+      { "id": "A", "text": "To make the camera dimmer" },
+      { "id": "B", "text": "To reduce CPU/GPU load and keep the UI responsive" },
+      { "id": "C", "text": "Because webcams cannot record more than 20 FPS" },
+      { "id": "D", "text": "To improve audio quality" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Running inference every frame can stall the UI; throttling to ~15–20 FPS keeps the experience smooth."
+  },
+  {
+    "id": "tech-006",
+    "category": "technology",
+    "difficulty": "medium",
+    "prompt": "What does 'offline-first' mean for this quiz app?",
+    "options": [
+      { "id": "A", "text": "The app only works in airplane mode" },
+      { "id": "B", "text": "All required assets and model files are bundled locally and no network is needed" },
+      { "id": "C", "text": "The app stores answers in a cloud database" },
+      { "id": "D", "text": "The app requires a login" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Offline-first means model files, WASM runtime and questions are served from localhost, so the demo works without internet."
+  },
+  {
+    "id": "tech-007",
+    "category": "technology",
+    "difficulty": "easy",
+    "prompt": "What is a webcam frame?",
+    "options": [
+      { "id": "A", "text": "A single still image captured from the video stream" },
+      { "id": "B", "text": "A type of HTML tag" },
+      { "id": "C", "text": "A CSS animation" },
+      { "id": "D", "text": "A database row" }
+    ],
+    "correctOptionId": "A",
+    "explanation": "A video stream is a sequence of frames; each frame is one still image that the model can analyse."
+  },
+  {
+    "id": "tech-008",
+    "category": "technology",
+    "difficulty": "medium",
+    "prompt": "Which browser API is used to access the webcam?",
+    "options": [
+      { "id": "A", "text": "localStorage" },
+      { "id": "B", "text": "getUserMedia" },
+      { "id": "C", "text": "fetch" },
+      { "id": "D", "text": "requestAnimationFrame" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "navigator.mediaDevices.getUserMedia requests camera (and microphone) access from the user."
+  },
+  {
+    "id": "tech-009",
+    "category": "technology",
+    "difficulty": "medium",
+    "prompt": "What is WASM short for?",
+    "options": [
+      { "id": "A", "text": "Web Assembly" },
+      { "id": "B", "text": "Wireless Access Module" },
+      { "id": "C", "text": "Web Analytics Manager" },
+      { "id": "D", "text": "Wide Area Storage Module" }
+    ],
+    "correctOptionId": "A",
+    "explanation": "WebAssembly (WASM) lets compiled code run in the browser at near-native speed; MediaPipe ships its runtime as WASM."
+  },
+  {
+    "id": "tech-010",
+    "category": "technology",
+    "difficulty": "hard",
+    "prompt": "Why should camera frames never leave the laptop in this demo?",
+    "options": [
+      { "id": "A", "text": "To make the demo slower" },
+      { "id": "B", "text": "To protect participant privacy — no recording or upload" },
+      { "id": "C", "text": "Because webcams cannot send data over the internet" },
+      { "id": "D", "text": "To save disk space" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Processing locally ensures no identifiable video is recorded or transmitted, which is the privacy promise in the spec."
+  },
+
+  {
+    "id": "science-001",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the SI unit of force?",
+    "options": [
+      { "id": "A", "text": "Joule" },
+      { "id": "B", "text": "Newton" },
+      { "id": "C", "text": "Watt" },
+      { "id": "D", "text": "Pascal" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Force is measured in newtons (N), where 1 N = 1 kg·m/s²."
+  },
+  {
+    "id": "science-002",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which organ pumps blood around the human body?",
+    "options": [
+      { "id": "A", "text": "Liver" },
+      { "id": "B", "text": "Lungs" },
+      { "id": "C", "text": "Heart" },
+      { "id": "D", "text": "Kidney" }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The heart is a muscular organ that pumps blood through the circulatory system."
+  },
+  {
+    "id": "science-003",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the chemical formula for water?",
+    "options": [
+      { "id": "A", "text": "CO₂" },
+      { "id": "B", "text": "H₂O" },
+      { "id": "C", "text": "O₂" },
+      { "id": "D", "text": "NaCl" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Water is H₂O — two hydrogen atoms bonded to one oxygen atom."
+  },
+  {
+    "id": "science-004",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What does DNA store?",
+    "options": [
+      { "id": "A", "text": "Energy for cells" },
+      { "id": "B", "text": "Genetic information" },
+      { "id": "C", "text": "Oxygen for blood" },
+      { "id": "D", "text": "Water for the body" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "DNA carries the genetic instructions used to build and operate living organisms."
+  },
+  {
+    "id": "science-005",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which planet is known as the Red Planet?",
+    "options": [
+      { "id": "A", "text": "Venus" },
+      { "id": "B", "text": "Jupiter" },
+      { "id": "C", "text": "Mars" },
+      { "id": "D", "text": "Mercury" }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Mars appears red because its surface is rich in iron oxide (rust)."
+  },
+  {
+    "id": "science-006",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What is the value of π (pi) to two decimal places?",
+    "options": [
+      { "id": "A", "text": "3.14" },
+      { "id": "B", "text": "2.71" },
+      { "id": "C", "text": "1.41" },
+      { "id": "D", "text": "4.13" }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Pi is the ratio of a circle's circumference to its diameter, approximately 3.14159…"
+  },
+  {
+    "id": "science-007",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which gas do plants absorb from the air for photosynthesis?",
+    "options": [
+      { "id": "A", "text": "Oxygen" },
+      { "id": "B", "text": "Nitrogen" },
+      { "id": "C", "text": "Carbon dioxide" },
+      { "id": "D", "text": "Hydrogen" }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Plants take in carbon dioxide and water, using sunlight to produce glucose and release oxygen."
+  },
+  {
+    "id": "science-008",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What is the derivative of x² with respect to x?",
+    "options": [
+      { "id": "A", "text": "x" },
+      { "id": "B", "text": "2x" },
+      { "id": "C", "text": "x²" },
+      { "id": "D", "text": "2" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "By the power rule, d/dx (x²) = 2x."
+  },
+  {
+    "id": "science-009",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What does a voltmeter measure?",
+    "options": [
+      { "id": "A", "text": "Current" },
+      { "id": "B", "text": "Resistance" },
+      { "id": "C", "text": "Potential difference (voltage)" },
+      { "id": "D", "text": "Power" }
+    ],
+    "correctOptionId": "C",
+    "explanation": "A voltmeter measures the potential difference between two points in a circuit, in volts."
+  },
+  {
+    "id": "science-010",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "In human genetics, how many chromosomes does a typical body cell contain?",
+    "options": [
+      { "id": "A", "text": "23" },
+      { "id": "B", "text": "46" },
+      { "id": "C", "text": "44" },
+      { "id": "D", "text": "92" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "A typical human somatic cell has 46 chromosomes — 23 pairs inherited from both parents."
+  },
+
+  {
+    "id": "commerce-001",
+    "category": "commerce",
+    "difficulty": "easy",
+    "prompt": "What does 'GDP' stand for?",
+    "options": [
+      { "id": "A", "text": "General Domestic Product" },
+      { "id": "B", "text": "Gross Domestic Product" },
+      { "id": "C", "text": "Global Development Plan" },
+      { "id": "D", "text": "Gross Deposit Percentage" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Gross Domestic Product measures the total value of goods and services produced within a country in a period."
+  },
+  {
+    "id": "commerce-002",
+    "category": "commerce",
+    "difficulty": "easy",
+    "prompt": "What is a 'balance sheet'?",
+    "options": [
+      { "id": "A", "text": "A list of daily sales" },
+      { "id": "B", "text": "A financial statement showing assets, liabilities and equity" },
+      { "id": "C", "text": "A type of bank loan" },
+      { "id": "D", "text": "A tax form" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "A balance sheet reports a company's assets, liabilities and shareholders' equity at a point in time."
+  },
+  {
+    "id": "commerce-003",
+    "category": "commerce",
+    "difficulty": "easy",
+    "prompt": "What does 'inflation' mean?",
+    "options": [
+      { "id": "A", "text": "A general rise in prices over time" },
+      { "id": "B", "text": "A fall in the value of the stock market" },
+      { "id": "C", "text": "An increase in unemployment" },
+      { "id": "D", "text": "A decrease in government spending" }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Inflation is the rate at which the general level of prices for goods and services rises, reducing purchasing power."
+  },
+  {
+    "id": "commerce-004",
+    "category": "commerce",
+    "difficulty": "medium",
+    "prompt": "What is 'working capital'?",
+    "options": [
+      { "id": "A", "text": "Money spent on fixed assets" },
+      { "id": "B", "text": "Current assets minus current liabilities" },
+      { "id": "C", "text": "Total revenue of a company" },
+      { "id": "D", "text": "Long-term debt" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Working capital = current assets − current liabilities; it measures short-term liquidity."
+  },
+  {
+    "id": "commerce-005",
+    "category": "commerce",
+    "difficulty": "medium",
+    "prompt": "Which of these is a direct tax?",
+    "options": [
+      { "id": "A", "text": "Goods and Services Tax (GST)" },
+      { "id": "B", "text": "Income tax" },
+      { "id": "C", "text": "Customs duty" },
+      { "id": "D", "text": "Excise duty" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Income tax is paid directly by the person earning income; GST, customs and excise are indirect taxes."
+  },
+  {
+    "id": "commerce-006",
+    "category": "commerce",
+    "difficulty": "medium",
+    "prompt": "What does 'ROI' stand for in business?",
+    "options": [
+      { "id": "A", "text": "Rate of Inflation" },
+      { "id": "B", "text": "Return on Investment" },
+      { "id": "C", "text": "Revenue of Industry" },
+      { "id": "D", "text": "Risk of Insolvency" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Return on Investment measures the gain or loss from an investment relative to its cost."
+  },
+  {
+    "id": "commerce-007",
+    "category": "commerce",
+    "difficulty": "medium",
+    "prompt": "What is a 'monopoly' market?",
+    "options": [
+      { "id": "A", "text": "A market with many small sellers" },
+      { "id": "B", "text": "A market with a single seller" },
+      { "id": "C", "text": "A market with no government rules" },
+      { "id": "D", "text": "A market for imported goods only" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "In a monopoly, one firm is the sole seller of a product with no close substitutes."
+  },
+  {
+    "id": "commerce-008",
+    "category": "commerce",
+    "difficulty": "hard",
+    "prompt": "What does 'liquidity' refer to?",
+    "options": [
+      { "id": "A", "text": "The ease of converting an asset into cash" },
+      { "id": "B", "text": "The total profit of a firm" },
+      { "id": "C", "text": "The number of employees" },
+      { "id": "D", "text": "The interest rate on a loan" }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Liquidity describes how quickly an asset can be converted to cash without significant loss of value."
+  },
+  {
+    "id": "commerce-009",
+    "category": "commerce",
+    "difficulty": "medium",
+    "prompt": "What is 'break-even point'?",
+    "options": [
+      { "id": "A", "text": "When revenue equals total costs" },
+      { "id": "B", "text": "When a company issues shares" },
+      { "id": "C", "text": "When a product is discontinued" },
+      { "id": "D", "text": "When profit reaches its maximum" }
+    ],
+    "correctOptionId": "A",
+    "explanation": "At the break-even point, total revenue exactly covers total costs, so profit is zero."
+  },
+  {
+    "id": "commerce-010",
+    "category": "commerce",
+    "difficulty": "hard",
+    "prompt": "What is the 'law of demand'?",
+    "options": [
+      { "id": "A", "text": "As price rises, quantity demanded falls, all else equal" },
+      { "id": "B", "text": "As price rises, quantity demanded rises" },
+      { "id": "C", "text": "Demand is always constant" },
+      { "id": "D", "text": "Supply always equals demand" }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The law of demand states an inverse relationship between price and quantity demanded, other factors held constant."
+  },
+
+  {
+    "id": "humanities-001",
+    "category": "humanities",
+    "difficulty": "easy",
+    "prompt": "Who wrote the play 'Romeo and Juliet'?",
+    "options": [
+      { "id": "A", "text": "Charles Dickens" },
+      { "id": "B", "text": "William Shakespeare" },
+      { "id": "C", "text": "Jane Austen" },
+      { "id": "D", "text": "Leo Tolstoy" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Romeo and Juliet is a tragedy written by William Shakespeare around 1595."
+  },
+  {
+    "id": "humanities-002",
+    "category": "humanities",
+    "difficulty": "easy",
+    "prompt": "What is the study of past events called?",
+    "options": [
+      { "id": "A", "text": "Geography" },
+      { "id": "B", "text": "History" },
+      { "id": "C", "text": "Economics" },
+      { "id": "D", "text": "Psychology" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "History is the discipline that studies and interprets past events, people and societies."
+  },
+  {
+    "id": "humanities-003",
+    "category": "humanities",
+    "difficulty": "medium",
+    "prompt": "Which ancient civilisation built the pyramids of Giza?",
+    "options": [
+      { "id": "A", "text": "Ancient Greece" },
+      { "id": "B", "text": "Ancient Egypt" },
+      { "id": "C", "text": "Ancient Rome" },
+      { "id": "D", "text": "Indus Valley" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The Great Pyramids of Giza were built in ancient Egypt as tombs for pharaohs."
+  },
+  {
+    "id": "humanities-004",
+    "category": "humanities",
+    "difficulty": "medium",
+    "prompt": "What is 'democracy'?",
+    "options": [
+      { "id": "A", "text": "Rule by a single monarch" },
+      { "id": "B", "text": "Rule by the people, usually through elected representatives" },
+      { "id": "C", "text": "Rule by the military" },
+      { "id": "D", "text": "Rule by religious leaders" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Democracy is a system of government in which power is vested in the people, who rule via elected representatives."
+  },
+  {
+    "id": "humanities-005",
+    "category": "humanities",
+    "difficulty": "medium",
+    "prompt": "Which river is most associated with the ancient Indian civilisation?",
+    "options": [
+      { "id": "A", "text": "Nile" },
+      { "id": "B", "text": "Indus" },
+      { "id": "C", "text": "Tigris" },
+      { "id": "D", "text": "Amazon" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The Indus Valley Civilisation flourished along the Indus River and its tributaries."
+  },
+  {
+    "id": "humanities-006",
+    "category": "humanities",
+    "difficulty": "medium",
+    "prompt": "What does 'culture' include?",
+    "options": [
+      { "id": "A", "text": "Only language" },
+      { "id": "B", "text": "Only food" },
+      { "id": "C", "text": "Beliefs, customs, arts, language and ways of life of a group" },
+      { "id": "D", "text": "Only laws" }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Culture is a shared set of beliefs, values, customs, arts, language and practices of a community."
+  },
+  {
+    "id": "humanities-007",
+    "category": "humanities",
+    "difficulty": "hard",
+    "prompt": "What is the 'Renaissance'?",
+    "options": [
+      { "id": "A", "text": "A period of European cultural and intellectual revival from the 14th to the 17th century" },
+      { "id": "B", "text": "A war fought in the 19th century" },
+      { "id": "C", "text": "A religious festival" },
+      { "id": "D", "text": "A type of government" }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The Renaissance was a revival of interest in classical learning, art and science in Europe after the Middle Ages."
+  },
+  {
+    "id": "humanities-008",
+    "category": "humanities",
+    "difficulty": "medium",
+    "prompt": "What is the Universal Declaration of Human Rights?",
+    "options": [
+      { "id": "A", "text": "A treaty signed by one country" },
+      { "id": "B", "text": "A document adopted by the United Nations in 1948 listing basic rights" },
+      { "id": "C", "text": "A set of school rules" },
+      { "id": "D", "text": "A trade agreement" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Adopted by the UN General Assembly in 1948, it sets out fundamental human rights to be universally protected."
+  },
+  {
+    "id": "humanities-009",
+    "category": "humanities",
+    "difficulty": "medium",
+    "prompt": "Who is known for writing the Indian national anthem?",
+    "options": [
+      { "id": "A", "text": "Rabindranath Tagore" },
+      { "id": "B", "text": "Mahatma Gandhi" },
+      { "id": "C", "text": "Jawaharlal Nehru" },
+      { "id": "D", "text": "Sardar Patel" }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Rabindranath Tagore wrote 'Jana Gana Mana', which became India's national anthem."
+  },
+  {
+    "id": "humanities-010",
+    "category": "humanities",
+    "difficulty": "hard",
+    "prompt": "What does the term 'society' refer to?",
+    "options": [
+      { "id": "A", "text": "A single individual" },
+      { "id": "B", "text": "A group of people living together with shared institutions and relationships" },
+      { "id": "C", "text": "A building" },
+      { "id": "D", "text": "A type of economy" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Society is an organised group of people associated together for religious, cultural, political or other purposes."
+  },
+
+  {
+    "id": "logic-001",
+    "category": "logic",
+    "difficulty": "easy",
+    "prompt": "What comes next in the sequence: 2, 4, 6, 8, ?",
+    "options": [
+      { "id": "A", "text": "9" },
+      { "id": "B", "text": "10" },
+      { "id": "C", "text": "12" },
+      { "id": "D", "text": "11" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The sequence adds 2 each time, so after 8 comes 10."
+  },
+  {
+    "id": "logic-002",
+    "category": "logic",
+    "difficulty": "easy",
+    "prompt": "If all roses are flowers and some flowers fade quickly, which statement must be true?",
+    "options": [
+      { "id": "A", "text": "All roses fade quickly" },
+      { "id": "B", "text": "Some roses fade quickly" },
+      { "id": "C", "text": "No conclusion about roses fading quickly is certain" },
+      { "id": "D", "text": "No flowers are roses" }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The 'some flowers' that fade may or may not include roses, so nothing certain follows about roses."
+  },
+  {
+    "id": "logic-003",
+    "category": "logic",
+    "difficulty": "medium",
+    "prompt": "A clock shows 3:00. What is the angle between the hour and minute hands?",
+    "options": [
+      { "id": "A", "text": "30°" },
+      { "id": "B", "text": "60°" },
+      { "id": "C", "text": "90°" },
+      { "id": "D", "text": "120°" }
+    ],
+    "correctOptionId": "C",
+    "explanation": "At 3:00 the minute hand is at 12 and the hour hand at 3, forming a 90° angle."
+  },
+  {
+    "id": "logic-004",
+    "category": "logic",
+    "difficulty": "medium",
+    "prompt": "If A = 1, B = 2, C = 3, what is the sum of the letters in 'CAB'?",
+    "options": [
+      { "id": "A", "text": "4" },
+      { "id": "B", "text": "5" },
+      { "id": "C", "text": "6" },
+      { "id": "D", "text": "7" }
+    ],
+    "correctOptionId": "C",
+    "explanation": "C = 3, A = 1, B = 2; 3 + 1 + 2 = 6."
+  },
+  {
+    "id": "logic-005",
+    "category": "logic",
+    "difficulty": "medium",
+    "prompt": "Which number is the odd one out: 2, 3, 5, 7, 9?",
+    "options": [
+      { "id": "A", "text": "2" },
+      { "id": "B", "text": "3" },
+      { "id": "C", "text": "5" },
+      { "id": "D", "text": "9" }
+    ],
+    "correctOptionId": "D",
+    "explanation": "All others (2, 3, 5, 7) are prime numbers; 9 is composite (3 × 3)."
+  },
+  {
+    "id": "logic-006",
+    "category": "logic",
+    "difficulty": "medium",
+    "prompt": "If today is Wednesday, what day will it be after 10 days?",
+    "options": [
+      { "id": "A", "text": "Friday" },
+      { "id": "B", "text": "Saturday" },
+      { "id": "C", "text": "Sunday" },
+      { "id": "D", "text": "Monday" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "10 days = 7 + 3; Wednesday + 3 days = Saturday."
+  },
+  {
+    "id": "logic-007",
+    "category": "logic",
+    "difficulty": "hard",
+    "prompt": "A bat and ball cost ₹110 together. The bat costs ₹100 more than the ball. How much does the ball cost?",
+    "options": [
+      { "id": "A", "text": "₹10" },
+      { "id": "B", "text": "₹5" },
+      { "id": "C", "text": "₹100" },
+      { "id": "D", "text": "₹15" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "If the ball costs ₹5, the bat costs ₹105, and together they total ₹110."
+  },
+  {
+    "id": "logic-008",
+    "category": "logic",
+    "difficulty": "medium",
+    "prompt": "Complete the pattern: A, C, E, G, ?",
+    "options": [
+      { "id": "A", "text": "H" },
+      { "id": "B", "text": "I" },
+      { "id": "C", "text": "J" },
+      { "id": "D", "text": "K" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The pattern skips one letter each time, so after G comes I."
+  },
+  {
+    "id": "logic-009",
+    "category": "logic",
+    "difficulty": "hard",
+    "prompt": "If 5 machines take 5 minutes to make 5 widgets, how long do 100 machines take to make 100 widgets?",
+    "options": [
+      { "id": "A", "text": "100 minutes" },
+      { "id": "B", "text": "5 minutes" },
+      { "id": "C", "text": "20 minutes" },
+      { "id": "D", "text": "50 minutes" }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Each machine makes 1 widget in 5 minutes, so 100 machines make 100 widgets in 5 minutes."
+  },
+  {
+    "id": "logic-010",
+    "category": "logic",
+    "difficulty": "medium",
+    "prompt": "Which word does not belong: Apple, Banana, Carrot, Mango?",
+    "options": [
+      { "id": "A", "text": "Apple" },
+      { "id": "B", "text": "Banana" },
+      { "id": "C", "text": "Carrot" },
+      { "id": "D", "text": "Mango" }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Apple, banana and mango are fruits; carrot is a vegetable."
+  }
+]
