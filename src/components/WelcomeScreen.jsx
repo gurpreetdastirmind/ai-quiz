@@ -1,12 +1,12 @@
 import { useState, useEffect } from 'react';
 
 const CATEGORIES = [
-  { id: 'technology',  label: 'AI & Technology' },
-  { id: 'science',     label: 'Science & Maths' },
-  { id: 'commerce',    label: 'Commerce' },
-  { id: 'humanities',  label: 'Humanities' },
-  { id: 'logic',       label: 'Logical reasoning' },
-  { id: 'mixed',       label: 'Mixed challenge' }
+  { id: 'technology',  label: 'AI & Technology',   icon: '🤖' },
+  { id: 'science',     label: 'Science & Maths',   icon: '🔬' },
+  { id: 'commerce',    label: 'Commerce',          icon: '📈' },
+  { id: 'humanities',  label: 'Humanities',        icon: '📚' },
+  { id: 'logic',       label: 'Logical reasoning', icon: '🧩' },
+  { id: 'mixed',       label: 'Mixed challenge',   icon: '✨' }
 ];
 
 export default function WelcomeScreen({ state, dispatch, onStartKeyboard, loading = false }) {
@@ -52,7 +52,7 @@ export default function WelcomeScreen({ state, dispatch, onStartKeyboard, loadin
     <section className="screen welcome">
       <h1>01 / Welcome</h1>
 
-      <h2>Student Details</h2>
+      <h2 className="subtitle">Student Details</h2>
       <div className="student-form">
         <input
           type="text"
@@ -83,7 +83,7 @@ export default function WelcomeScreen({ state, dispatch, onStartKeyboard, loadin
         </select>
       </div>
 
-      <p className="subtitle">Choose your challenge</p>
+      <h2 className="subtitle">Choose your challenge</h2>
 
       <div className="category-grid" role="radiogroup" aria-label="Quiz category">
         {CATEGORIES.map(cat => (
@@ -95,6 +95,7 @@ export default function WelcomeScreen({ state, dispatch, onStartKeyboard, loadin
             onClick={() => setSelected(cat.id)}
             disabled={loading}
           >
+            <span style={{ marginRight: 8 }}>{cat.icon}</span>
             {cat.label}
           </button>
         ))}
@@ -104,12 +105,12 @@ export default function WelcomeScreen({ state, dispatch, onStartKeyboard, loadin
 
       <div className="actions">
         <button className="btn primary" disabled={!selected || !isStudentValid || loading} onClick={startGesture}>
-          {loading ? 'Generating…' : 'Start challenge'}
+          {loading ? 'Generating…' : '🚀 Start challenge'}
         </button>
         <button className="btn outline" disabled={!selected || !isStudentValid || loading} onClick={startKeyboard}>
-          Keyboard mode
+          ⌨️ Keyboard mode
         </button>
-        <span className="notice">Camera processed locally</span>
+        <span className="notice">🔒 Camera processed locally</span>
       </div>
 
       {recent.length > 0 && (
