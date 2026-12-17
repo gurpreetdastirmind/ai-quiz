@@ -8,7 +8,7 @@ import WelcomeScreen from './components/WelcomeScreen';
 import CalibrationScreen from './components/CalibrationScreen';
 import QuizScreen from './components/QuizScreen';
 import ResultsScreen from './components/ResultsScreen';
-import logoImg from './image/logo122.png';
+import logoImg from './image/logo1222.png';
 import './app.css';
 
 export default function App() {
