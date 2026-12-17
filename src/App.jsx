@@ -8,6 +8,7 @@ import WelcomeScreen from './components/WelcomeScreen';
 import CalibrationScreen from './components/CalibrationScreen';
 import QuizScreen from './components/QuizScreen';
 import ResultsScreen from './components/ResultsScreen';
+import logoImg from './image/logo122.png';
 import './app.css';
 
 export default function App() {
@@ -47,12 +48,20 @@ export default function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <span className="brand">ASTIRMIND / AI QUIZ ARENA</span>
+        <div className="brand-wrap">
+          <div className="brand-logo" aria-hidden="true">
+            <img src={logoImg} alt="AstirMind Logo" />
+          </div>
+          <div className="brand-text">
+            <span className="brand">ASTIRMIND / AI QUIZ ARENA</span>
+            <span className="brand-sub">Gesture Vision • Neural Learning</span>
+          </div>
+        </div>
+
         <span className="local">
-          {loading ? 'Generating…' : source === 'local' ? 'LOCAL DEMO (offline)' : 'LOCAL DEMO'}
+          {loading ? 'Generating…' : source === 'local' ? 'OFFLINE DEMO' : 'LIVE DEMO'}
         </span>
       </header>
-
       <main className="app-main">
         {state.phase === 'WELCOME' && (
           <WelcomeScreen state={state} dispatch={dispatch} onStartKeyboard={startKeyboard} loading={loading} />
